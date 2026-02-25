@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Keep only the main reproduction notebook
+reproduce.ipynb
+reproduce_update.ipynb
+
+# Outputs / logs / experiments
+outputs/
+**/outputs/
+*.log
+*.tmp
+*.cache
+
+# Local datasets / large assets
+data/
+**/data/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Model weights / checkpoints (keep these out of git; provide download instructions instead)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Build artifacts
+build/
+**/build/
+dist/
+**/dist/
+*.obj
+*.pdb
+*.lib
+*.exp
+*.ilk
+*.ninja
+*.vcxproj*
+*.sln
+
+# Project-specific build/tmp dirs
+hashencoder/tmp_build/
+hashencoder/tmp_build*/
+tmp_build/
+submodules/simple-knn/build/
+submodules/flow-based-diff-gaussian-rasterization/build/
+
+# Third-party checkouts (optional, keep out of Git)
+third_party/sam2/
+
+# Convenience scripts logs
+submodules/*/*.log
+submodules/*/build_*.log
